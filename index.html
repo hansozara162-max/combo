@@ -9,16 +9,60 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body id="home">
     <!-- Background Elements -->
     <div class="glow glow-1"></div>
     <div class="glow glow-2"></div>
 
+    <!-- Top Left Logo -->
+    <div class="top-left-logo">
+        <h1 class="logo-title"><span style="color: #9b51e0;">PRO</span> <span style="color: #00d2ff;">DESIGN</span></h1>
+    </div>
+
+    <!-- Center Nav -->
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Services</a></li>
+            <li><a href="#skills">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
     <header class="hero">
-        <h1 class="hero-title"><span style="color: #9b51e0;">PRO</span> <span style="color: #00d2ff;">DESIGN</span></h1>
-        <h2 class="hero-headline">Design that <span class="gradient-text">Captivates</span>.<br>Websites that <span
-                class="gradient-text">Perform</span>.<br>Marketing that <span class="gradient-text">Converts</span>.
-        </h2>
+        <div class="hero-content">
+            <h2 class="hero-headline">Design that <span class="gradient-text">Captivates</span>.<br>Websites that <span
+                    class="gradient-text">Perform</span>.<br>Marketing that <span class="gradient-text">Converts</span>.
+            </h2>
+            <p class="hero-subtitle">Elevating brands with cohesive visual identity, seamless digital experiences, and
+                data-driven Meta marketing strategies.</p>
+            <a href="portfolio.pdf" download class="download-btn">Download Portfolio</a>
+        </div>
+
+        <div class="hero-visual" id="mockup-container">
+            <div class="mobile-mockup" id="mobile-mockup">
+                <div class="m-notch"></div>
+                <div class="mockup-screen">
+                    <div class="m-header">PRO DESIGN</div>
+                    <div class="m-scroll-container">
+                        <div class="m-scroll-track">
+                            <div class="m-scroll-content">
+                                <img src="logo.png" alt="Logo" class="m-design">
+                                <img src="flyer.png" alt="Flyer" class="m-design">
+                                <img src="ecommerce_mockup.png" alt="Web" class="m-design">
+                                <img src="fb_ad_results.png" alt="Ad" class="m-design">
+                            </div>
+                            <div class="m-scroll-content">
+                                <img src="logo.png" alt="Logo" class="m-design">
+                                <img src="flyer.png" alt="Flyer" class="m-design">
+                                <img src="ecommerce_mockup.png" alt="Web" class="m-design">
+                                <img src="fb_ad_results.png" alt="Ad" class="m-design">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </header>
 
     <main class="content-wrapper">
@@ -27,7 +71,15 @@
             <!-- Web Developer Card -->
             <article class="skill-card compact-card" data-skill="web">
                 <div class="card-content-wrapper">
-                    <h2 class="card-title">Web Developer</h2>
+                    <h2 class="card-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="card-icon">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                        Web Developer
+                    </h2>
                     <div class="card-details">
                         <p>Building high-performance, scalable web apps.</p>
                         <ul class="skill-tags">
@@ -42,7 +94,17 @@
             <!-- Graphic Designer Card -->
             <article class="skill-card compact-card" data-skill="graphic">
                 <div class="card-content-wrapper">
-                    <h2 class="card-title">Graphic Designer</h2>
+                    <h2 class="card-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="card-icon">
+                            <path d="m12 19 7-7 3 3-7 7-3-3z" />
+                            <path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                            <path d="m2 2 7.586 7.586" />
+                            <circle cx="11" cy="11" r="2" />
+                        </svg>
+                        Graphic Designer
+                    </h2>
                     <div class="card-details">
                         <p>Crafting stunning designs and visual identities.</p>
                         <ul class="skill-tags">
@@ -57,7 +119,20 @@
             <!-- Meta Marketer Card -->
             <article class="skill-card compact-card" data-skill="meta">
                 <div class="card-content-wrapper">
-                    <h2 class="card-title">Meta Marketer</h2>
+                    <h2 class="card-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="card-icon">
+                            <circle cx="12" cy="12" r="10" />
+                            <circle cx="12" cy="12" r="6" />
+                            <g stroke="red">
+                                <circle cx="12" cy="12" r="2" fill="red" />
+                                <path d="m22 2-8 8" stroke-width="3" />
+                                <path d="m18 2 4 4" stroke-width="3" />
+                            </g>
+                        </svg>
+                        Meta Marketer
+                    </h2>
                     <div class="card-details">
                         <p>Driving ROI via data-driven ad campaigns.</p>
                         <ul class="skill-tags">

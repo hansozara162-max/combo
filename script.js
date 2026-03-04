@@ -60,4 +60,26 @@ document.addEventListener('DOMContentLoaded', () => {
             closeModal();
         }
     });
+
+    // 3D Mouse Tracking for Mobile Mockup
+    const heroSection = document.querySelector('.hero');
+    const mobileMockup = document.getElementById('mobile-mockup');
+
+    if (heroSection && mobileMockup) {
+        document.addEventListener('mousemove', (e) => {
+            // Only apply 3D effect on larger screens
+            if (window.innerWidth > 900) {
+                const xAxis = (window.innerWidth / 2 - e.pageX) / 25;
+                const yAxis = (window.innerHeight / 2 - e.pageY) / 25;
+                mobileMockup.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
+            }
+        });
+
+        // Reset transform when mouse leaves window
+        document.addEventListener('mouseleave', () => {
+            if (window.innerWidth > 900) {
+                mobileMockup.style.transform = `rotateY(0deg) rotateX(0deg)`;
+            }
+        });
+    }
 });
